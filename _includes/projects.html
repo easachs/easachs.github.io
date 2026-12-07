@@ -1,13 +1,14 @@
 <section id="projects">
   <div class="container">
-    <h2 class="text-center"><strong>Projects</strong></h2>
+    <h2 class="text-center"><strong>Selected work</strong></h2>
 
     <div class="project-grid">
       <div class="project-card">
         <p class="project-text">
-          <a href="https://www.foundmyfitness.com/" target="_blank">FoundMyFitness</a> is a web platform focused on
-          the science of nutrition, genetics, and cognitive and physical wellbeing. It features articles, interviews
-          and research, empowering users to make informed decisions about their health and wellness.
+          <a href="https://www.foundmyfitness.com/" target="_blank" rel="noopener">FoundMyFitness</a> publishes articles
+          and interviews on nutrition, genetics, and health. As a Rails developer, I rebuilt its multi-step Genetic
+          Report Wizard and worked on analytics and A/B testing.
+          <a href="{{ '/work/foundmyfitness/' | relative_url }}">Project details</a>
         </p>
 
         <div class="carousel" id="fmf">
@@ -19,9 +20,23 @@
 
       <div class="project-card">
         <p class="project-text">
-          <a href="https://skedaddle.herokuapp.com/" target="_blank">Skedaddle</a> is a travel itinerary generator.
-          It consumes several APIs to create a custom itinerary with parks, restaurants, airports, museums, maps
-          and more, and uses AI to generate a recommended day-by-day play-by-play for your trip.
+          <a href="https://www.easachs.com/yearzero" target="_blank">Year Zero</a> is an interactive web experience set
+          in a dystopian future. Users navigate government terminals, uncover hidden interactions, and piece together
+          lost history through puzzles and fragmented records.
+        </p>
+
+        <div class="carousel" id="yearzero">
+          <img src="/assets/images/projects/yz/yearzero.jpg" alt="Year Zero" class="carousel-image active">
+          <img src="/assets/images/projects/yz/collapse.jpg" alt="Collapse" class="carousel-image">
+          <img src="/assets/images/projects/yz/classified.jpg" alt="Classified" class="carousel-image">
+        </div>
+      </div>
+
+      <div class="project-card">
+        <p class="project-text">
+          <a href="https://github.com/easachs/skedaddle" target="_blank" rel="noopener">Skedaddle</a> is a Rails trip
+          planner that combines destination search, activity filters, and a day-by-day itinerary.
+          <a href="{{ '/work/skedaddle/' | relative_url }}">Walkthrough</a>
         </p>
 
         <div class="carousel" id="skedaddle">
@@ -37,7 +52,7 @@
           helps users build routines and manage their nutrition, fitness, reading, and job search with stats and
           AI-powered insights for personalized guidance and motivation.
         </p>
-      
+
         <div class="carousel" id="mmt">
           <img src="/assets/images/projects/mmt/dash1.jpg" alt="Momentum" class="carousel-image active">
           <img src="/assets/images/projects/mmt/dash2.jpg" alt="Momentum" class="carousel-image">
@@ -47,15 +62,14 @@
 
       <div class="project-card">
         <p class="project-text">
-          <a href="https://www.easachs.com/yearzero" target="_blank">Year Zero</a> is an interactive web experience set
-          in a dystopian future. Users navigate government terminals, uncover hidden interactions, and piece together
-          lost history through puzzles and fragmented records.
+          <a href="{{ '/order/' | relative_url }}">Order of the Phantom</a> is an online archive of the Order’s history,
+          observations, and annual gatherings.
         </p>
-      
-        <div class="carousel" id="yearzero">
-          <img src="/assets/images/projects/yz/yearzero.jpg" alt="Year Zero" class="carousel-image active">
-          <img src="/assets/images/projects/yz/collapse.jpg" alt="Collapse" class="carousel-image">
-          <img src="/assets/images/projects/yz/classified.jpg" alt="Classified" class="carousel-image">
+
+        <div class="carousel" id="order">
+          <img src="{{ '/assets/images/projects/oqp/home.jpg' | relative_url }}" alt="Order of the Phantom homepage" class="carousel-image active">
+          <img src="{{ '/assets/images/projects/oqp/archives.jpg' | relative_url }}" alt="The Order’s archives" class="carousel-image">
+          <img src="{{ '/assets/images/projects/oqp/history.jpg' | relative_url }}" alt="The Order’s historical timeline" class="carousel-image">
         </div>
       </div>
     </div>

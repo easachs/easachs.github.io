@@ -4,14 +4,13 @@
   margin-top: 4rem;
 }
 
-@media (max-width: 48em) {
-  #about {
-    display: none;
-  }
+.about-content h2 {
+  margin-bottom: 2rem;
 }
 
-.about-content h2 {
-  margin: 0 2rem 4rem 2rem;
+.about-intro {
+  max-width: 60ch;
+  margin: 0 auto 3rem;
 }
 
 .about-cards {
@@ -52,5 +51,11 @@
 @media (max-width: 48em) {
   .about-card p {
     text-align: center;
+  }
+}
+
+@media (max-width: 48em) {
+  .about-cards {
+    display: none;
   }
 }
