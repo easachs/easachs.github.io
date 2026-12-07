@@ -5,8 +5,6 @@ date:   2024-08-28 12:00:00
 tags: rails gems tutorial frontend
 ---
 
-<img class="post-pic" src="/assets/images/posts/view-components.jpg" alt="Views Components">
-
 When it comes to creating a clean, maintainable, and efficient codebase in a Rails application, the combination of View Components and Stimulus controllers can be a game-changer. In this post, I'll share how I’ve leveraged these tools to enhance the frontend of my Rails application, making it more modular and easier to work with.
 
 ### Why View Components?
