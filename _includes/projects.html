@@ -1,45 +1,63 @@
-<section id="work" class="wrap section" aria-labelledby="work-title">
-  <h2 id="work-title">Selected work</h2>
-  <article class="feature">
-    <a class="project-image" href="{{ '/work/foundmyfitness/' | relative_url }}" aria-label="Read the FoundMyFitness case study">
-      <img src="{{ '/assets/images/projects/fmf/genetics.jpg' | relative_url }}" alt="FoundMyFitness genetics page">
-    </a>
-    <div>
-      <p class="category">Rails development</p>
-      <h3>FoundMyFitness</h3>
-      <p>I rebuilt the multi-step Genetic Report Wizard for a health science platform, using ViewComponent, Stimulus, and Turbo. I also worked on server-side analytics and A/B testing.</p>
-      <a class="text-link" href="{{ '/work/foundmyfitness/' | relative_url }}">Read the case study <span aria-hidden="true">↗</span></a>
+<section id="projects">
+  <div class="container">
+    <h2 class="text-center"><strong>Projects</strong></h2>
+
+    <div class="project-grid">
+      <div class="project-card">
+        <p class="project-text">
+          <a href="https://www.foundmyfitness.com/" target="_blank">FoundMyFitness</a> is a web platform focused on
+          the science of nutrition, genetics, and cognitive and physical wellbeing. It features articles, interviews
+          and research, empowering users to make informed decisions about their health and wellness.
+        </p>
+
+        <div class="carousel" id="fmf">
+          <img src="/assets/images/projects/fmf/fmf.jpg" alt="FoundMyFitness" class="carousel-image active">
+          <img src="/assets/images/projects/fmf/genetics.jpg" alt="Genetics" class="carousel-image">
+          <img src="/assets/images/projects/fmf/science.jpg" alt="Science" class="carousel-image">
+        </div>
+      </div>
+
+      <div class="project-card">
+        <p class="project-text">
+          <a href="https://skedaddle.herokuapp.com/" target="_blank">Skedaddle</a> is a travel itinerary generator.
+          It consumes several APIs to create a custom itinerary with parks, restaurants, airports, museums, maps
+          and more, and uses AI to generate a recommended day-by-day play-by-play for your trip.
+        </p>
+
+        <div class="carousel" id="skedaddle">
+          <img src="/assets/images/projects/ske/skedaddle.jpg" alt="Skedaddle" class="carousel-image active">
+          <img src="/assets/images/projects/ske/search.jpg" alt="Search" class="carousel-image">
+          <img src="/assets/images/projects/ske/porto.jpg" alt="Porto" class="carousel-image">
+        </div>
+      </div>
+
+      <div class="project-card">
+        <p class="project-text">
+          <a href="https://github.com/easachs/momentum" target="_blank">Momentum</a> is a personal assistant that
+          helps users build routines and manage their nutrition, fitness, reading, and job search with stats and
+          AI-powered insights for personalized guidance and motivation.
+        </p>
+      
+        <div class="carousel" id="mmt">
+          <img src="/assets/images/projects/mmt/dash1.jpg" alt="Momentum" class="carousel-image active">
+          <img src="/assets/images/projects/mmt/dash2.jpg" alt="Momentum" class="carousel-image">
+          <img src="/assets/images/projects/mmt/habits.jpg" alt="Momentum" class="carousel-image">
+        </div>
+      </div>
+
+      <div class="project-card">
+        <p class="project-text">
+          <a href="https://www.easachs.com/yearzero" target="_blank">Year Zero</a> is an interactive web experience set
+          in a dystopian future. Users navigate government terminals, uncover hidden interactions, and piece together
+          lost history through puzzles and fragmented records.
+        </p>
+      
+        <div class="carousel" id="yearzero">
+          <img src="/assets/images/projects/yz/yearzero.jpg" alt="Year Zero" class="carousel-image active">
+          <img src="/assets/images/projects/yz/collapse.jpg" alt="Collapse" class="carousel-image">
+          <img src="/assets/images/projects/yz/classified.jpg" alt="Classified" class="carousel-image">
+        </div>
+      </div>
     </div>
-  </article>
-  <article class="feature feature-reverse">
-    <a class="project-image" href="{{ '/yearzero/' | relative_url }}" aria-label="Enter Year Zero">
-      <img src="{{ '/assets/images/projects/yz/yearzero.jpg' | relative_url }}" alt="Year Zero’s Department of Virtue terminal" loading="lazy">
-    </a>
-    <div>
-      <p class="category">Interactive fiction</p>
-      <h3>Year Zero</h3>
-      <p>A fictional government terminal. Follow the official record, recover missing fragments, and find out what the Department of Virtue left out.</p>
-      <a class="text-link" href="{{ '/yearzero/' | relative_url }}">Enter Year Zero <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-  <div class="more-work">
-    <article>
-      <p class="category">Rails · API integration</p>
-      <h3>Skedaddle</h3>
-      <p>A trip planner that turns a destination and a set of interests into a day-by-day itinerary.</p>
-      <a href="{{ '/work/skedaddle/' | relative_url }}">See the walkthrough</a>
-    </article>
-    <article>
-      <p class="category">Django</p>
-      <h3>Momentum</h3>
-      <p>A personal dashboard for tracking habits and job applications.</p>
-      <a href="https://github.com/easachs/momentum">View source</a>
-    </article>
-    <article>
-      <p class="category">Web experiment</p>
-      <h3>Order of the Quantum Phantom</h3>
-      <p>A fictional archive where meeting minutes and observation logs lead to a puzzle about a missing year.</p>
-      <a href="{{ '/order/' | relative_url }}">Browse the archive</a>
-    </article>
   </div>
 </section>

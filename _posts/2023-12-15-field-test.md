@@ -1,6 +1,5 @@
 ---
 layout: post
-description: Set up a Rails A/B test for a newsletter signup with field_test.
 title:  Split Testing with Rails
 date:   2023-12-15 12:00:00
 tags: rails gems tutorial backend

@@ -1,0 +1,76 @@
+%vertical-rhythm {
+  margin-bottom: $spacing-unit / 2;
+}
+
+html {
+  font-size: 65%;
+  scroll-behavior: smooth;
+}
+
+body, h1, h2, h3, h4, h5, h6,
+p, blockquote, pre, hr,
+dl, dd, ol, ul, figure {
+  font-family: $base-font-family;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: $light-muted;
+  color: $grey-color;
+  font-family: $base-font-family;
+}
+
+p {
+  font-size: 1.6rem;
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+}
+
+strong {
+  font-weight: bold;
+  color: $primary;
+}
+
+h2 {
+  font-size: 4rem;
+  font-weight: $base-font-weight;
+  line-height: 1.4;
+  margin-bottom: 4rem;
+}
+
+@media (max-width: 48em) {
+  h2 {
+    font-size: 2.4rem;
+  }
+
+  h2.text-center {
+    font-size: 3.2rem;
+  }
+}
+
+@media (max-width: 62em) {
+  h2 {
+    font-size: 3.2rem;
+  }
+}
+
+a:link,
+a:visited {
+  color: $primary-dark;
+  text-decoration: none;
+}
+
+a:hover,
+a:active {
+  cursor: pointer;
+  color: $light;
+}
+
+ul {
+  list-style: none;
+}

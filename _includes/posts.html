@@ -1,12 +1,17 @@
-<section id="writing" class="wrap section ruled" aria-labelledby="writing-title">
-  <h2 id="writing-title">Writing</h2>
-  {% for post in site.posts limit:3 %}
-  <article class="writing-row">
-    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
-    <div>
-      <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-      <p>{{ post.description | escape }}</p>
+<div class="container">
+  <h2 class="text-center"><strong>Posts</strong></h2>
+
+  <div class="posts-list">
+    {%- for post in site.posts limit:3 -%}
+    <div class="posts-card">
+      <a href="{{ post.url | relative_url }}" target="_blank">
+        <div class="posts-top">
+          <p class="posts-date">{{ post.date | date: "%b %-d, %Y" }}</p>
+          <p class="posts-name">{{ post.title }}</p>
+        </div>
+        <p class="posts-content">{{ post.content | strip_html | truncatewords: 10 }}</p>
+      </a>
     </div>
-  </article>
-  {% endfor %}
-</section>
+    {%- endfor -%}
+  </div>
+</div>
