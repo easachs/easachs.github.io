@@ -5,8 +5,6 @@ date:   2023-12-22 12:00:00
 tags: rails tutorial backend
 ---
 
-<img class="post-pic" src="/assets/images/posts/server-side-analytics.jpg" alt="Google Analytics">
-
 Have you ever wondered how users interact with your applications - where they visit, what they click? Collecting metrics like these for a site can provide invaluable insights into your audience's behavior.
 
 This is where analytics comes in - **Google Analytics** is a free web analytics service that can help you to better understand how many people are visiting your site, where they're coming from (search engines, direct links, social media), and their general geographical location. You can also track engagement - how long users stay on your site, which pages they visit, and their navigation paths, as well as other interactions like signing up for mailers, filling out forms, or making purchases. Finally and crucially, data can all be obtained anonymously, protecting users privacy.

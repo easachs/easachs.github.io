@@ -1,11 +1,9 @@
 ---
 layout: post
-title:  Split Testing with Rails
+title:  Split Testing with Ruby on Rails
 date:   2023-12-15 12:00:00
 tags: rails gems tutorial backend
 ---
-
-<img class="post-pic" src="/assets/images/posts/field-test.jpg" alt="Split Testing">
 
 Split testing, also known as A/B testing, is a practice used in web development to improve user experience and increase a site's effectiveness by comparing metrics for different versions of a given feature. In other words, which option performs better? This can be measured by user engagement, such as time spent on a page, or conversion rates - counting relative clicks, form submissions, purchases, or any other performance indicator.
 
