@@ -1,5 +1,6 @@
 ---
 layout: post
+description: Send events to Google Analytics 4 from a Rails backend.
 title:  Server-Side Google Analytics
 date:   2023-12-22 12:00:00
 tags: rails tutorial backend

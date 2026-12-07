@@ -1,36 +1,14 @@
 ---
 layout: post
+description: Build a reusable checkbox group with Rails ViewComponent and Stimulus.
 title:  View Components and Stimulus
 date:   2024-08-28 12:00:00
 tags: rails gems tutorial frontend
 ---
 
-<img class="post-pic" src="/assets/images/posts/view-components.jpg" alt="Views Components">
+Skedaddle lets travelers pick the activities and cuisines they want in an itinerary. I needed checkbox groups that looked the same across forms and could each handle their own “Select All” control. In Rails, I used a ViewComponent for the markup and Stimulus for the behavior.
 
-When it comes to creating a clean, maintainable, and efficient codebase in a Rails application, the combination of View Components and Stimulus controllers can be a game-changer. In this post, I'll share how I’ve leveraged these tools to enhance the frontend of my Rails application, making it more modular and easier to work with.
-
-### Why View Components?
-In large Rails applications, views can quickly become unwieldy. The more complex the UI, the harder it is to maintain clarity and consistency across different parts of the app. Without proper organization, views can turn into a tangled web of HTML, ERB, and embedded Ruby logic that’s difficult to manage, test, and maintain.
-
-#### The Problem with Traditional Rails Views
-Traditionally, Rails views rely heavily on partials to keep things organized. While partials help, they don’t fully address the challenges of maintaining large, complex UIs. Partials can become cumbersome when you need to pass a lot of data into them, and they don’t inherently provide a clean way to encapsulate view logic. This often leads to duplicated code across multiple views, making it harder to keep your application DRY.
-
-As your application grows, you might find yourself repeating similar HTML structures with slight variations, or worse, embedding complex Ruby logic directly into your views. This not only clutters your views but also makes it challenging to test and refactor your UI components.
-
-#### The View Components Solution
-View Components offer a powerful alternative by allowing you to encapsulate view logic into small, reusable components. Think of View Components as a way to create mini, self-contained view classes that handle their own rendering. This approach encourages a clear separation of concerns: each component is responsible for its own behavior and appearance, making your codebase more modular and maintainable.
-
-With View Components, you can:
-
-- **Encapsulate view logic:** Keep the logic for rendering a specific part of the UI within a single component. This makes it easier to understand and modify individual parts of your UI without affecting other areas of your application.
-- **Reduce duplication:** By creating reusable components, you can avoid duplicating the same HTML and logic across multiple views. This not only keeps your code DRY but also ensures consistency across your app.
-- **Simplify testing:** Since each component is a standalone class, you can write unit tests for your view components just like you would for models or controllers. This makes it easier to test complex UI logic in isolation.
-- **Ease refactoring:** Refactoring becomes simpler when you can focus on small, isolated components instead of large, monolithic views. If a design or behavior change is needed, you only need to update the component, and the change will propagate wherever the component is used.
-
-For more information, check out the View Component documentation [here](https://viewcomponent.org/).
-
-#### An Example: The Checkbox Component
-To illustrate the power of View Components, let’s look at a specific feature in Skedaddle: selecting activities and restaurants.
+## The checkbox component
 
 In Skedaddle, users can select multiple options from a list of activities (like beaches, parks, and museums) and cuisines (like Italian, Japanese, and BBQ). Initially, this logic was scattered across different views, leading to a lot of duplicated code and potential inconsistencies.
 

@@ -1,7 +1,8 @@
-<footer>
-  <div class="footer-content">
-    {% include social.html %}
-    <p>&copy; {{ site.time | date: '%Y' }} Eli Sachs</p>
-    <p class="disclaimer">This site uses Google Analytics. <a href="https://tools.google.com/dlpage/gaoptout" target="_blank">Opt out.</a></p>
-  </div>
+<footer class="wrap site-footer ruled">
+  <p>&copy; {{ site.time | date: '%Y' }} Eli Sachs</p>
+  <nav aria-label="Elsewhere">
+    <a href="https://github.com/{{ site.github_username }}">GitHub</a>
+    <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}">LinkedIn</a>
+    <a href="https://tools.google.com/dlpage/gaoptout">Analytics opt-out</a>
+  </nav>
 </footer>

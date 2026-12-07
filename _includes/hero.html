@@ -1,19 +1,12 @@
-<section class="hero">
-  <div class="header">
-    <h1>eli sachs</h1>
-    <p>Teacher, traveler, collaborator, runner, 6th grade spelling bee champion, and former Peace Corps volunteer.</p>
-    <p>Educator turned fullstack developer with a passion for learning languages and problem solving.</p>
-    <div class="header-links">
-      {% include social.html %}
-      <div class="resume-container">
-        <a href="/assets/files/eli-sachs-resume.pdf" target="_blank" class="btn" rel="noreferrer">
-          <span>Resume</span>
-        </a>
-        <div class="social-links resume-download">
-          <a href="/assets/files/eli-sachs-resume.pdf" download="eli-sachs-resume.pdf">
-            <i class="fas fa-file-download"></i>
-          </a>
-        </div>
+<section class="hero" aria-labelledby="intro-title">
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1 id="intro-title">eli sachs</h1>
+      <p class="intro">I’m a former teacher and Peace Corps volunteer. I build web apps and make interactive fiction for the web.</p>
+      <p class="hero-note">Runner, language learner, sixth-grade spelling bee champion.</p>
+      <div class="hero-actions">
+        <a class="button" href="#work">See my work <span aria-hidden="true">↓</span></a>
+        <a href="{{ '/assets/files/eli-sachs-resume.pdf' | relative_url }}">Résumé <span class="format">(PDF)</span></a>
       </div>
     </div>
   </div>

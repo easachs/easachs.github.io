@@ -1,12 +1,17 @@
-<!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: " en" }}">
-
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
 {% include head.html %}
-
 <body>
-  <main>
-    {{ content }}
-  </main>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap site-header">
+    <a class="wordmark" href="{{ '/' | relative_url }}">eli sachs</a>
+    <nav aria-label="Primary">
+      <a href="{{ '/' | relative_url }}#work">Work</a>
+      <a href="{{ '/' | relative_url }}#writing">Writing</a>
+      <a href="{{ '/' | relative_url }}#about">About</a>
+    </nav>
+  </header>
+  <main id="main">{{ content }}</main>
+  {% include footer.html %}
 </body>
-
 </html>

@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article class="article wrap case-study">
+  <a class="back" href="{{ '/' | relative_url }}#work">← All work</a>
+  <header>
+    <p class="category">{{ page.category | escape }}</p>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="lede">{{ page.description | escape }}</p>
+  </header>
+  {{ content }}
+</article>
